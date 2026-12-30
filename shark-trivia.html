@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shark Trivia | Scott Schroeder</title>
+  <meta name="description" content="A shark who can't read English goes on a game show. Built in Unity and C# by Short Fin Studio at SAU GameLabs.">
+  <meta property="og:title" content="Shark Trivia">
+  <meta property="og:description" content="A shark who can't read English goes on a game show.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://schrosam.github.io/shark-trivia.html">
+  <meta property="og:image" content="https://schrosam.github.io/assets/shark-trivia/social.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&amp;family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/pico.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    // Runs before first paint so a saved theme does not flash.
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="shark">
+  <header class="container site-header">
+    <a class="wordmark" href="./">SchroSam</a>
+    <nav aria-label="Projects">
+      <a href="scoundrel-deluxe.html">Scoundrel Deluxe</a>
+      <a href="blob.html">BLOB</a>
+      <a href="shark-trivia.html" aria-current="page">Shark Trivia</a>
+    </nav>
+    <button id="theme-toggle" class="outline" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <!-- EDIT: SHARK TRIVIA -->
+    <section class="container game">
+      <div class="game-title">
+        <div>
+          <h1>Shark Trivia</h1>
+          <p class="lead">A shark who can't read English goes on a game show.</p>
+        </div>
+        <div class="links">
+          <a role="button" href="https://github.com/EricWRogers/SharkTrivia">Source</a>
+        </div>
+      </div>
+      <img src="assets/shark-trivia/punch.webp" width="1600" height="900" alt="The Shark Trivia logo over the game's win screen, where a grinning shark lounges on stacks of cash.">
+      <div class="game-body">
+        <dl class="facts">
+          <dt>Role</dt><dd>Cipher engineer</dd>
+          <dt>Team</dt><dd>Short Fin Studio, at SAU GameLabs</dd>
+          <dt>Built with</dt><dd>Unity, C#</dd>
+          <dt>Year</dt><dd>2025</dd>
+        </dl>
+        <div>
+          <p>You're Mr. Mako, pulled out of the ocean to be the guest star of a new game show. The host's questions show up in cipher, so you work out the alphabet letter by letter in a journal and pick up hints from the crew backstage. Between trivia rounds there are minigames, including bowling and shark dentistry. Win and you're the smartest shark in America.</p>
+          <h2>What I did</h2>
+          <p>I was one of two cipher engineers. I wrote the decoder that tracks which letters you've earned and which you've only guessed, including the wrong ones. I also worked on letter randomization, the difficulty modes, and the journal you decode with.</p>
+          <div class="shots">
+            <figure>
+              <img src="assets/shark-trivia/stage.webp" width="960" height="540" loading="lazy" alt="The empty game show stage with a lit Trivia sign.">
+              <figcaption>The stage</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shark-trivia/lose-screen.webp" width="960" height="540" loading="lazy" alt="A sad purple shark lying on the sea floor.">
+              <figcaption>What losing looks like</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: SHARK TRIVIA -->
+  </main>
+
+  <footer class="container site-footer">
+    <p>The best way to reach me is email: <a href="mailto:schrosam@gmail.com">schrosam@gmail.com</a></p>
+    <p>Shark Trivia art is by the Short Fin Studio art team, with title design by P.J. Ferguson.</p>
+  </footer>
+</body>
+</html>

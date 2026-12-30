@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLOB | Scott Schroeder</title>
+  <meta name="description" content="A blob breaks out of a lab using the body parts it finds on the way. A 2D physics platformer built in Unity and C#, shown at Arkansas Indie Fest 2025.">
+  <meta property="og:title" content="BLOB">
+  <meta property="og:description" content="A blob breaks out of a lab using the body parts it finds on the way.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://schrosam.github.io/blob.html">
+  <meta property="og:image" content="https://schrosam.github.io/assets/blob/social.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&amp;family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/pico.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    // Runs before first paint so a saved theme does not flash.
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="blob">
+  <header class="container site-header">
+    <a class="wordmark" href="./">SchroSam</a>
+    <nav aria-label="Projects">
+      <a href="scoundrel-deluxe.html">Scoundrel Deluxe</a>
+      <a href="blob.html" aria-current="page">BLOB</a>
+      <a href="shark-trivia.html">Shark Trivia</a>
+    </nav>
+    <button id="theme-toggle" class="outline" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <!-- EDIT: BLOB -->
+    <section class="container game">
+      <div class="game-title">
+        <div>
+          <h1>BLOB</h1>
+          <p class="lead">A blob breaks out of a lab using the body parts it finds on the way.</p>
+        </div>
+        <div class="links">
+          <a role="button" href="https://github.com/SchroSam/BLOBv2">Source</a>
+        </div>
+      </div>
+      <img src="assets/blob/punch.webp" width="1600" height="900" alt="The BLOB cover art, a green blob with a robot arm sticking out of it, combined with the game's janitor boss hovering on rocket flames.">
+      <div class="game-body">
+        <dl class="facts">
+          <dt>Role</dt><dd>Programmer</dd>
+          <dt>Team</dt><dd>Sam Schibi, Jameson Foster, Duncan Lowther, Andrew Tobias</dd>
+          <dt>Built with</dt><dd>Unity, C#</dd>
+          <dt>Shown at</dt><dd>Arkansas Indie Fest 2025, selected exhibitor</dd>
+        </dl>
+        <div>
+          <p>A 2D physics platformer. You roll through the facility soaking up arms, legs and batteries, then fire them back out at robots or use them to get past puzzles. Dashing stuns enemies. The final boss is the janitor.</p>
+          <h2>What I did</h2>
+          <p>I rebuilt the leg robots and enemy collision, got the elevators working, and added the boss physics and pause menu. This is the build Sam Schibi and I took to Arkansas Indie Fest. I pushed eighteen numbered fixes to it on the day of the show.</p>
+          <div class="shots">
+            <figure>
+              <video src="assets/blob/gameplay.mp4" poster="assets/blob/gameplay-poster.webp" width="426" height="240" muted loop playsinline controls preload="none" aria-label="BLOB gameplay: the blob rolls through the lab picking up limbs."></video>
+              <figcaption>Gameplay</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/blob/how-to-blob.webp" width="960" height="540" loading="lazy" alt="Blueprint titled How to BLOB: A and D move, Shift dashes to stun enemies.">
+              <figcaption>The tutorial blueprint</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: BLOB -->
+  </main>
+
+  <footer class="container site-footer">
+    <p>The best way to reach me is email: <a href="mailto:schrosam@gmail.com">schrosam@gmail.com</a></p>
+    <p>BLOB art is by Duncan Lowther, Andrew Tobias and Sam Schibi.</p>
+  </footer>
+</body>
+</html>
