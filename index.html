@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scott Schroeder (SchroSam), game developer</title>
+  <meta name="description" content="Portfolio of Scott Schroeder, a game development senior at Southern Arkansas University. Scoundrel Deluxe, BLOB and Shark Trivia, built in Unity and C#.">
+  <meta property="og:title" content="Scott Schroeder, game developer">
+  <meta property="og:description" content="Scoundrel Deluxe, BLOB and Shark Trivia, built in Unity and C#.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://schrosam.github.io/">
+  <meta property="og:image" content="https://schrosam.github.io/assets/scoundrel-deluxe/social.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&amp;family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/pico.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    // Runs before first paint so a saved theme does not flash.
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <header class="container site-header">
+    <a class="wordmark" href="./">SchroSam</a>
+    <button id="theme-toggle" class="outline" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <!-- EDIT: BIO -->
+    <section class="container bio">
+      <div>
+        <h1>Scott Schroeder</h1>
+        <p class="lead">I'm a game programmer and a senior in game development at Southern Arkansas University in Magnolia. Most of what I make is in Unity and C#.</p>
+        <p>My full name is Samuel Scott Schroeder. I go by Scott, and by SchroSam online. On my own I'm building Scoundrel Deluxe, a card game you can play in your browser. On team projects I've worked on enemy behavior, physics, menus, and a cipher that scrambles every line a game show host says to a shark.</p>
+        <p>I also write C++ and Python. One of my Python tools, <a href="https://github.com/SchroSam/MoxCardProcessor">MoxCardProcessor</a>, parses Magic: The Gathering card lists for building a proxy cube.</p>
+        <div class="links">
+          <a role="button" href="https://github.com/SchroSam">GitHub</a>
+          <a role="button" class="outline" href="https://schrosam.itch.io">itch.io</a>
+          <a role="button" class="outline" href="mailto:schrosam@gmail.com">Email me</a>
+        </div>
+      </div>
+      <img src="assets/scott-schroeder.webp" width="460" height="460" alt="Scott Schroeder">
+    </section>
+    <!-- END: BIO -->
+
+    <!-- EDIT: SCOUNDREL DELUXE -->
+    <section class="game scoundrel" id="scoundrel-deluxe">
+      <div class="container">
+        <img src="assets/scoundrel-deluxe/punch.webp" width="1600" height="893" alt="A Scoundrel Deluxe room with four cards on the table: a winged monster, a foil potion, a smaller potion and a tentacled sorcerer.">
+        <div class="game-body">
+          <div>
+            <h2>Scoundrel Deluxe</h2>
+            <p class="lead">A roguelite where a 52-card deck is the dungeon.</p>
+            <div class="links">
+              <a role="button" href="https://schrosam.itch.io/scoundrel-deluxe">Play it on itch.io</a>
+              <a role="button" class="outline" href="https://github.com/SchroSam/ScoundrelDeluxe">Source</a>
+            </div>
+            <dl class="facts">
+              <dt>Role</dt><dd>Solo developer</dd>
+              <dt>Built with</dt><dd>Unity, C#</dd>
+              <dt>Plays on</dt><dd>Browser, Windows, macOS, Linux, Android</dd>
+              <dt>Status</dt><dd>In development</dd>
+            </dl>
+          </div>
+          <div>
+            <p>Hearts are potions, diamonds are weapons, and every spade and club is a monster. Four cards make a room. You take three, and the last one follows you into the next room. Between floors you spend gold at a shop on a stronger deck, more health, or a fireball scroll that destroys a monster and its neighbors.</p>
+            <p>It's based on the solo card game Scoundrel, with four characters who each bend its rules. The Knight is simple and tanky. The Wizard spends mana instead of using weapons. The Elf has less health but carries two weapons. The Warrior can go berserk.</p>
+            <div class="shots">
+              <figure>
+                <img src="assets/scoundrel-deluxe/characters.webp" width="960" height="537" loading="lazy" alt="Character select screen with the Elf highlighted.">
+                <figcaption>Picking a character</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/scoundrel-deluxe/shop.webp" width="960" height="536" loading="lazy" alt="Shop screen selling a weapon card, armor, fireball scrolls and a charm.">
+                <figcaption>The shop between floors</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: SCOUNDREL DELUXE -->
+
+    <!-- EDIT: BLOB -->
+    <section class="game blob" id="blob">
+      <div class="container">
+        <img src="assets/blob/punch.webp" width="1600" height="900" loading="lazy" alt="The BLOB cover art, a green blob with a robot arm sticking out of it, combined with the game's janitor boss hovering on rocket flames.">
+        <div class="game-body">
+          <div>
+            <h2>BLOB</h2>
+            <p class="lead">A blob breaks out of a lab using the body parts it finds on the way.</p>
+            <div class="links">
+              <a role="button" href="https://github.com/SchroSam/BLOBv2">Source</a>
+            </div>
+            <dl class="facts">
+              <dt>Role</dt><dd>Programmer</dd>
+              <dt>Team</dt><dd>Sam Schibi, Jameson Foster, Duncan Lowther, Andrew Tobias</dd>
+              <dt>Built with</dt><dd>Unity, C#</dd>
+              <dt>Shown at</dt><dd>Arkansas Indie Fest 2025, selected exhibitor</dd>
+            </dl>
+          </div>
+          <div>
+            <p>A 2D physics platformer. You roll through the facility soaking up arms, legs and batteries, then fire them back out at robots or use them to get past puzzles. Dashing stuns enemies. The final boss is the janitor.</p>
+            <h3>What I did</h3>
+            <p>I rebuilt the leg robots and enemy collision, got the elevators working, and added the boss physics and pause menu. This is the build Sam Schibi and I took to Arkansas Indie Fest. I pushed eighteen numbered fixes to it on the day of the show.</p>
+            <div class="shots">
+              <figure>
+                <video src="assets/blob/gameplay.mp4" poster="assets/blob/gameplay-poster.webp" width="426" height="240" muted loop playsinline controls preload="none" aria-label="BLOB gameplay: the blob rolls through the lab picking up limbs."></video>
+                <figcaption>Gameplay</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/blob/how-to-blob.webp" width="960" height="540" loading="lazy" alt="Blueprint titled How to BLOB: A and D move, Shift dashes to stun enemies.">
+                <figcaption>The tutorial blueprint</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: BLOB -->
+
+    <!-- EDIT: SHARK TRIVIA -->
+    <section class="game shark" id="shark-trivia">
+      <div class="container">
+        <img src="assets/shark-trivia/punch.webp" width="1600" height="900" loading="lazy" alt="The Shark Trivia logo over the game's win screen, where a grinning shark lounges on stacks of cash.">
+        <div class="game-body">
+          <div>
+            <h2>Shark Trivia</h2>
+            <p class="lead">A shark who can't read English goes on a game show.</p>
+            <div class="links">
+              <a role="button" href="https://github.com/EricWRogers/SharkTrivia">Source</a>
+            </div>
+            <dl class="facts">
+              <dt>Role</dt><dd>Cipher engineer</dd>
+              <dt>Team</dt><dd>Short Fin Studio, at SAU GameLabs</dd>
+              <dt>Built with</dt><dd>Unity, C#</dd>
+              <dt>Year</dt><dd>2025</dd>
+            </dl>
+          </div>
+          <div>
+            <p>You're Mr. Mako, pulled out of the ocean to be the guest star of a new game show. The host's questions show up in cipher, so you work out the alphabet letter by letter in a journal and pick up hints from the crew backstage. Between trivia rounds there are minigames, including bowling and shark dentistry. Win and you're the smartest shark in America.</p>
+            <h3>What I did</h3>
+            <p>I was one of two cipher engineers. I wrote the decoder that tracks which letters you've earned and which you've only guessed, including the wrong ones. I also worked on letter randomization, the difficulty modes, and the journal you decode with.</p>
+            <div class="shots">
+              <figure>
+                <img src="assets/shark-trivia/stage.webp" width="960" height="540" loading="lazy" alt="The empty game show stage with a lit Trivia sign.">
+                <figcaption>The stage</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/shark-trivia/lose-screen.webp" width="960" height="540" loading="lazy" alt="A sad purple shark lying on the sea floor.">
+                <figcaption>What losing looks like</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: SHARK TRIVIA -->
+  </main>
+
+  <footer class="container site-footer">
+    <p>The best way to reach me is email: <a href="mailto:schrosam@gmail.com">schrosam@gmail.com</a></p>
+    <!-- Keep the Scoundrel Deluxe credits: the CC BY licenses require them wherever the art appears. -->
+    <p>Scoundrel Deluxe monster art is from <a href="https://gourdin-konbo-club.itch.io/illustrated-bestiary">Illustrated Bestiary</a> by Gourdin Konbo Club, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Item art is from <a href="https://axebane.itch.io/free-fantasy-stock-art">Free Fantasy Stock Art</a> by Axebane, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. BLOB art is by Duncan Lowther, Andrew Tobias and Sam Schibi. Shark Trivia art is by the Short Fin Studio art team, with title design by P.J. Ferguson.</p>
+  </footer>
+</body>
+</html>
