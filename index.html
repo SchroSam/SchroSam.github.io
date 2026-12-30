@@ -26,6 +26,11 @@
 <body>
   <header class="container site-header">
     <a class="wordmark" href="./">SchroSam</a>
+    <nav aria-label="Projects">
+      <a href="scoundrel-deluxe.html">Scoundrel Deluxe</a>
+      <a href="blob.html">BLOB</a>
+      <a href="shark-trivia.html">Shark Trivia</a>
+    </nav>
     <button id="theme-toggle" class="outline" type="button">Dark mode</button>
   </header>
 
@@ -47,119 +52,31 @@
     </section>
     <!-- END: BIO -->
 
-    <!-- EDIT: SCOUNDREL DELUXE -->
-    <section class="game scoundrel" id="scoundrel-deluxe">
-      <div class="container">
-        <img src="assets/scoundrel-deluxe/punch.webp" width="1600" height="893" alt="A Scoundrel Deluxe room with four cards on the table: a winged monster, a foil potion, a smaller potion and a tentacled sorcerer.">
-        <div class="game-body">
-          <div>
-            <h2>Scoundrel Deluxe</h2>
-            <p class="lead">A roguelite where a 52-card deck is the dungeon.</p>
-            <div class="links">
-              <a role="button" href="https://schrosam.itch.io/scoundrel-deluxe">Play it on itch.io</a>
-              <a role="button" class="outline" href="https://github.com/SchroSam/ScoundrelDeluxe">Source</a>
-            </div>
-            <dl class="facts">
-              <dt>Role</dt><dd>Solo developer</dd>
-              <dt>Built with</dt><dd>Unity, C#</dd>
-              <dt>Plays on</dt><dd>Browser, Windows, macOS, Linux, Android</dd>
-              <dt>Status</dt><dd>In development</dd>
-            </dl>
-          </div>
-          <div>
-            <p>Hearts are potions, diamonds are weapons, and every spade and club is a monster. Four cards make a room. You take three, and the last one follows you into the next room. Between floors you spend gold at a shop on a stronger deck, more health, or a fireball scroll that destroys a monster and its neighbors.</p>
-            <p>It's based on the solo card game Scoundrel, with four characters who each bend its rules. The Knight is simple and tanky. The Wizard spends mana instead of using weapons. The Elf has less health but carries two weapons. The Warrior can go berserk.</p>
-            <div class="shots">
-              <figure>
-                <img src="assets/scoundrel-deluxe/characters.webp" width="960" height="537" loading="lazy" alt="Character select screen with the Elf highlighted.">
-                <figcaption>Picking a character</figcaption>
-              </figure>
-              <figure>
-                <img src="assets/scoundrel-deluxe/shop.webp" width="960" height="536" loading="lazy" alt="Shop screen selling a weapon card, armor, fireball scrolls and a charm.">
-                <figcaption>The shop between floors</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
+    <!-- EDIT: PROJECTS -->
+    <section class="container projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card scoundrel" id="scoundrel-deluxe">
+          <img src="assets/scoundrel-deluxe/punch.webp" width="1600" height="893" alt="A Scoundrel Deluxe room with four cards on the table: a winged monster, a foil potion, a smaller potion and a tentacled sorcerer.">
+          <h3>Scoundrel Deluxe</h3>
+          <p>A roguelite where a 52-card deck is the dungeon.</p>
+          <a role="button" href="scoundrel-deluxe.html">View Scoundrel Deluxe</a>
+        </article>
+        <article class="card blob" id="blob">
+          <img src="assets/blob/punch.webp" width="1600" height="900" alt="The BLOB cover art, a green blob with a robot arm sticking out of it, combined with the game's janitor boss hovering on rocket flames.">
+          <h3>BLOB</h3>
+          <p>A blob breaks out of a lab using the body parts it finds on the way.</p>
+          <a role="button" href="blob.html">View BLOB</a>
+        </article>
+        <article class="card shark" id="shark-trivia">
+          <img src="assets/shark-trivia/punch.webp" width="1600" height="900" alt="The Shark Trivia logo over the game's win screen, where a grinning shark lounges on stacks of cash.">
+          <h3>Shark Trivia</h3>
+          <p>A shark who can't read English goes on a game show.</p>
+          <a role="button" href="shark-trivia.html">View Shark Trivia</a>
+        </article>
       </div>
     </section>
-    <!-- END: SCOUNDREL DELUXE -->
-
-    <!-- EDIT: BLOB -->
-    <section class="game blob" id="blob">
-      <div class="container">
-        <img src="assets/blob/punch.webp" width="1600" height="900" loading="lazy" alt="The BLOB cover art, a green blob with a robot arm sticking out of it, combined with the game's janitor boss hovering on rocket flames.">
-        <div class="game-body">
-          <div>
-            <h2>BLOB</h2>
-            <p class="lead">A blob breaks out of a lab using the body parts it finds on the way.</p>
-            <div class="links">
-              <a role="button" href="https://github.com/SchroSam/BLOBv2">Source</a>
-            </div>
-            <dl class="facts">
-              <dt>Role</dt><dd>Programmer</dd>
-              <dt>Team</dt><dd>Sam Schibi, Jameson Foster, Duncan Lowther, Andrew Tobias</dd>
-              <dt>Built with</dt><dd>Unity, C#</dd>
-              <dt>Shown at</dt><dd>Arkansas Indie Fest 2025, selected exhibitor</dd>
-            </dl>
-          </div>
-          <div>
-            <p>A 2D physics platformer. You roll through the facility soaking up arms, legs and batteries, then fire them back out at robots or use them to get past puzzles. Dashing stuns enemies. The final boss is the janitor.</p>
-            <h3>What I did</h3>
-            <p>I rebuilt the leg robots and enemy collision, got the elevators working, and added the boss physics and pause menu. This is the build Sam Schibi and I took to Arkansas Indie Fest. I pushed eighteen numbered fixes to it on the day of the show.</p>
-            <div class="shots">
-              <figure>
-                <video src="assets/blob/gameplay.mp4" poster="assets/blob/gameplay-poster.webp" width="426" height="240" muted loop playsinline controls preload="none" aria-label="BLOB gameplay: the blob rolls through the lab picking up limbs."></video>
-                <figcaption>Gameplay</figcaption>
-              </figure>
-              <figure>
-                <img src="assets/blob/how-to-blob.webp" width="960" height="540" loading="lazy" alt="Blueprint titled How to BLOB: A and D move, Shift dashes to stun enemies.">
-                <figcaption>The tutorial blueprint</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- END: BLOB -->
-
-    <!-- EDIT: SHARK TRIVIA -->
-    <section class="game shark" id="shark-trivia">
-      <div class="container">
-        <img src="assets/shark-trivia/punch.webp" width="1600" height="900" loading="lazy" alt="The Shark Trivia logo over the game's win screen, where a grinning shark lounges on stacks of cash.">
-        <div class="game-body">
-          <div>
-            <h2>Shark Trivia</h2>
-            <p class="lead">A shark who can't read English goes on a game show.</p>
-            <div class="links">
-              <a role="button" href="https://github.com/EricWRogers/SharkTrivia">Source</a>
-            </div>
-            <dl class="facts">
-              <dt>Role</dt><dd>Cipher engineer</dd>
-              <dt>Team</dt><dd>Short Fin Studio, at SAU GameLabs</dd>
-              <dt>Built with</dt><dd>Unity, C#</dd>
-              <dt>Year</dt><dd>2025</dd>
-            </dl>
-          </div>
-          <div>
-            <p>You're Mr. Mako, pulled out of the ocean to be the guest star of a new game show. The host's questions show up in cipher, so you work out the alphabet letter by letter in a journal and pick up hints from the crew backstage. Between trivia rounds there are minigames, including bowling and shark dentistry. Win and you're the smartest shark in America.</p>
-            <h3>What I did</h3>
-            <p>I was one of two cipher engineers. I wrote the decoder that tracks which letters you've earned and which you've only guessed, including the wrong ones. I also worked on letter randomization, the difficulty modes, and the journal you decode with.</p>
-            <div class="shots">
-              <figure>
-                <img src="assets/shark-trivia/stage.webp" width="960" height="540" loading="lazy" alt="The empty game show stage with a lit Trivia sign.">
-                <figcaption>The stage</figcaption>
-              </figure>
-              <figure>
-                <img src="assets/shark-trivia/lose-screen.webp" width="960" height="540" loading="lazy" alt="A sad purple shark lying on the sea floor.">
-                <figcaption>What losing looks like</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- END: SHARK TRIVIA -->
+    <!-- END: PROJECTS -->
   </main>
 
   <footer class="container site-footer">
