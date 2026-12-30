@@ -25,3 +25,11 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
   });
   document.querySelectorAll("video").forEach((video) => clips.observe(video));
 }
+
+// Scoundrel Deluxe is a download of over 100 MB, so it loads only when someone clicks play.
+document.querySelectorAll(".player").forEach((player) => {
+  player.addEventListener("click", () => {
+    player.replaceChildren(player.querySelector("template").content);
+    player.querySelector("iframe").focus();
+  }, { once: true });
+});
