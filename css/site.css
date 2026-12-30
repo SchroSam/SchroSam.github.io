@@ -1,0 +1,232 @@
+/* Loaded after pico.min.css. Each game sets its own colors in the "Game colors" block. */
+
+:root {
+  --pico-font-family-sans-serif: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --pico-font-family: var(--pico-font-family-sans-serif);
+  --pico-font-size: 106.25%;
+  --pico-line-height: 1.6;
+  --pico-border-radius: 0.375rem;
+  --display: "Archivo", "Arial Black", sans-serif;
+
+  --band: light-dark(#f7f6fb, #14131b);
+  --ink: light-dark(#1b1926, #ebe9f2);
+}
+
+/* Shared by the page and by every colored band */
+body,
+.game {
+  --button: var(--ink);
+  --button-ink: var(--band);
+  --pico-color: var(--ink);
+  --pico-h1-color: var(--ink);
+  --pico-h2-color: var(--ink);
+  --pico-h3-color: var(--ink);
+  --pico-primary: var(--ink);
+  --pico-primary-hover: var(--ink);
+  --pico-primary-underline: color-mix(in srgb, var(--ink) 45%, transparent);
+  --pico-primary-hover-underline: var(--ink);
+  --pico-primary-focus: color-mix(in srgb, var(--ink) 45%, transparent);
+  --pico-primary-background: var(--button);
+  --pico-primary-border: var(--button);
+  --pico-primary-inverse: var(--button-ink);
+  --pico-primary-hover-background: color-mix(in srgb, var(--button) 85%, var(--button-ink));
+  --pico-primary-hover-border: var(--pico-primary-hover-background);
+  background: var(--band);
+  color: var(--ink);
+}
+
+/* Game colors */
+.scoundrel {
+  --band: light-dark(#f1d68a, #33270b);
+  --ink: light-dark(#2a1d03, #f8e9bd);
+}
+
+.blob {
+  --band: light-dark(#bdd6a3, #1c2e11);
+  --ink: light-dark(#14260a, #dcefc9);
+}
+
+.shark {
+  --band: light-dark(#93d8de, #0c3541);
+  --ink: light-dark(#05272f, #cdf0f3);
+  --button: light-dark(#a82a13, #ff8d70);
+  --button-ink: light-dark(#ffffff, #2b0a02);
+}
+
+.container {
+  width: min(1240px, 100% - 2.5rem);
+  max-width: none;
+  padding-inline: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-stretch: 125%;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* Header and bio */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wordmark {
+  font-family: var(--display);
+  font-stretch: 125%;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+#theme-toggle {
+  width: auto;
+  margin: 0;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+main {
+  padding-block: 0 !important;
+}
+
+.bio {
+  margin-block: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+  padding-block: clamp(1rem, 4vw, 3rem) clamp(3rem, 7vw, 5.5rem);
+}
+
+.bio h1 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.5rem, 7vw, 5.25rem);
+  line-height: 0.95;
+}
+
+.bio p {
+  max-width: 38rem;
+}
+
+.bio .lead {
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+.bio img {
+  width: 100%;
+  border-radius: var(--pico-border-radius);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.links [role="button"] {
+  margin: 0;
+}
+
+/* Games */
+.game {
+  margin: 0;
+  padding-block: clamp(1.25rem, 4vw, 3.5rem) clamp(3rem, 7vw, 6rem);
+}
+
+.game img,
+.game video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--pico-border-radius);
+}
+
+.game figcaption {
+  padding-top: 0.5rem;
+  color: inherit;
+  font-size: 0.9rem;
+}
+
+.game-body {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1.5rem clamp(2rem, 5vw, 4.5rem);
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.game h2 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(2.1rem, 4.6vw, 3.5rem);
+  line-height: 1;
+}
+
+.game h3 {
+  margin-block: 1.75rem 0.5rem;
+  font-size: 1.15rem;
+}
+
+.game .lead {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.5rem 1.25rem;
+  margin: 1.5rem 0 0;
+}
+
+.facts dt {
+  font-weight: 700;
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.site-footer {
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  max-width: 75ch;
+}
+
+@media (max-width: 800px) {
+  .bio,
+  .game-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bio img {
+    max-width: 11rem;
+    order: -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .shots {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
