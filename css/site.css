@@ -275,10 +275,20 @@ main {
   font-size: 1.25rem;
 }
 
+/* The game crops instead of shrinking in a small frame, so the whole 980x640 frame is scaled down.
+   tan(atan2()) divides two lengths into the plain number that scale needs. */
 .player iframe {
+  --fit: min(1, tan(atan2(100cqw, 980px)));
   display: block;
-  margin: 0 auto;
+  margin: 0 auto calc((var(--fit) - 1) * 640px);
   border-radius: var(--pico-border-radius);
+  scale: var(--fit);
+  transform-origin: 0 0;
+}
+
+.player iframe:fullscreen {
+  --fit: 1;
+  border-radius: 0;
 }
 
 .game figcaption {
