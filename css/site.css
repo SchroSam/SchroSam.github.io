@@ -256,6 +256,31 @@ main {
   border-radius: var(--pico-border-radius);
 }
 
+/* A game that replaces its lead image when someone clicks play */
+.player {
+  position: relative;
+  container-type: inline-size;
+}
+
+.player img {
+  cursor: pointer;
+}
+
+.player button {
+  position: absolute;
+  inset: 0;
+  width: fit-content;
+  height: fit-content;
+  margin: auto;
+  font-size: 1.25rem;
+}
+
+.player iframe {
+  display: block;
+  margin: 0 auto;
+  border-radius: var(--pico-border-radius);
+}
+
 .game figcaption {
   padding-top: 0.5rem;
   color: inherit;
